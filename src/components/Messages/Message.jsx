@@ -1,4 +1,5 @@
-function Message({ m, onReact }) {
+
+export function Message({ m, onReact }) {
   const [menu, setMenu] = useState(false);
   return (
     <motion.div {...fade} className={`message-row ${m.ai ? 'message-ai' : ''}`}>
