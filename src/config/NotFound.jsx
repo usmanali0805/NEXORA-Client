@@ -1,4 +1,4 @@
-function NotFound() {
+export function NotFound() {
   return (
     <div className="not-found">
       <span className="eyebrow">A LITTLE OFF COURSE</span>

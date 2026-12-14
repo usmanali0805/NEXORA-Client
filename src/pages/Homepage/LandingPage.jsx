@@ -1,4 +1,12 @@
-function Landing() {
+import { useEffect, useRef } from 'react';
+import { gsap } from 'gsap';
+import { Logo, Button, Avatar, SectionTitle } from '../../components/UI';
+import { ArrowRight, ArrowUpRight, FileText, Code2, Image, Hash, MessageCircle, Users, Settings } from 'lucide-react';
+import './LandingPage.css';
+import { Link } from 'react-router-dom';
+
+
+export function Landing() {
   const hero = useRef(null);
   const artRef = useRef(null);
   const handleLiftMove = (event) => {

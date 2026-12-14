@@ -1,4 +1,11 @@
-function WorkspaceMembers() {
+import { MoreHorizontal, UserPlus } from 'lucide-react';
+import { useApp } from '../../context/AppContext';
+import { Button, Avatar, PageHeader } from '../../components/UI';
+import toast from 'react-hot-toast';
+// import './Workspacemembers.css';
+
+
+export function WorkspaceMembers() {
   const { people } = useApp();
   return (
     <>

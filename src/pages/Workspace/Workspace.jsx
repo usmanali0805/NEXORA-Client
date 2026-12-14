@@ -1,4 +1,13 @@
-function Workspace() {
+import { useEffect, useState } from 'react';
+import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
+import { ArrowRight, AtSign, Check, MoreHorizontal, Paperclip, PanelRightClose, PanelRightOpen, Search, Send, Smile, Users, X } from 'lucide-react';
+import { useApp } from '../../context/AppContext';
+import { Avatar, Button, EmptyState, Message, PageHeader } from '../../components/UI';
+import toast from 'react-hot-toast';
+// import './Workspace.css';
+import { aiService } from '../../services/mockServices';
+
+export function Workspace() {
   const { workspaceId } = useParams();
   const { workspaces, setWorkspaces, people, messages, setMessages, setActiveWorkspace } = useApp();
   const ws = workspaces.find((w) => w.id === workspaceId) || workspaces[0];

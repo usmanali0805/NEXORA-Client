@@ -1,3 +1,14 @@
+import { useState } from 'react';
+import { motion } from 'framer-motion';
+import ReactMarkdown from 'react-markdown';
+import { Prism as SyntaxHighlighter } from 'react-syntax-highlighter';
+import { oneDark } from 'react-syntax-highlighter/dist/esm/styles/prism';
+import { Copy, MessageCircle, MoreHorizontal, Smile } from 'lucide-react';
+import toast from 'react-hot-toast';
+// import { fade } from '../../utils/animations';
+import './Messages.css';
+import { Avatar } from '../UI';
+
 
 export function Message({ m, onReact }) {
   const [menu, setMenu] = useState(false);

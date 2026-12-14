@@ -1,4 +1,11 @@
-function SettingsPage() {
+import { useState } from 'react';
+// import './SettingsPage.css';
+import { Check, LogOut } from 'lucide-react';
+import { Button, PageHeader } from '../../components/UI';
+import { authService } from '../../services/mockServices';
+
+
+export function SettingsPage() {
   const [theme, setTheme] = useState('Light');
   const [checks, setChecks] = useState([true, true, false]);
   return (

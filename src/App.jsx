@@ -3,19 +3,32 @@ import { Routes, Route, Navigate, useLocation } from 'react-router-dom';
 import { PublicLayout, AuthLayout, AppLayout } from './layouts/Layouts';
 import {
   Landing,
-  AuthPage,
-  Dashboard,
-  Workspace,
-  AIChat,
+  // AuthPage,
+  // Dashboard,
+  // Workspace,
+  // AIChat,
   Conversations,
-  CreateWorkspace,
-  JoinWorkspace,
-  WorkspaceMembers,
-  Notifications,
-  ProfileSettings,
-  SettingsPage,
-  NotFound,
+  // CreateWorkspace,
+  // JoinWorkspace,
+  // WorkspaceMembers,
+  // Notifications,
+  // ProfileSettings,
+  // SettingsPage,
+  // NotFound,
 } from './pages/Pages';
+import AuthPage from './pages/Auth/Signup';
+import Dashboard from './pages/Dashboard/Dashboard';
+import Workspace from './pages/Workspace/Workspace';
+import AIChat from './pages/Chat/AIChat';
+// import Conversations from './pages/Conversations/Conversations';
+import CreateWorkspace from './pages/Workspace/CreateWorkspace';
+import JoinWorkspace from './pages/Workspace/JoinWorkspace';
+import WorkspaceMembers from './pages/Workspace/WorkspaceMembers';
+import Notifications from './components/Notifications/Notification';
+import ProfileSettings from './pages/Profile/ProfileSettings';
+import SettingsPage from './pages/Setting/Settingspage';
+import NotFound from './config/NotFound';
+
 import { useApp } from './context/AppContext';
 function CustomCursor() {
   const dot = useRef(null),

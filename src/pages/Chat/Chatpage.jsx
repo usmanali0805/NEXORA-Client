@@ -1,4 +1,9 @@
-function Conversations() {
+import { useState } from 'react';
+import toast from 'react-hot-toast';
+import './AIChat.css';
+import { Link } from 'react-router-dom';
+import { Avatar, Button, PageHeader } from '../../components/UI';
+export function Conversations() {
   const [query, setQuery] = useState('');
   const data = [
     {

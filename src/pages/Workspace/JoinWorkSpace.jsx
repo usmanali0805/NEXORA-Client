@@ -1,4 +1,11 @@
-function JoinWorkspace() {
+import { useState } from 'react';
+// import './JoinWorkSpace.css';
+import { ArrowRight, Check } from 'lucide-react';
+import { Button, PageHeader } from '../../components/UI';
+import toast from 'react-hot-toast';
+
+
+export function JoinWorkspace() {
   const [code, setCode] = useState('');
   const [done, setDone] = useState(false);
   return (

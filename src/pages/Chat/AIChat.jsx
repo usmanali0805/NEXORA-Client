@@ -1,4 +1,11 @@
-function AIChat() {
+import { useState } from 'react';
+import { ArrowUpRight, Copy, RefreshCw, Send, ThumbsDown, ThumbsUp ,Paperclip } from 'lucide-react';
+import ReactMarkdown from 'react-markdown';
+import toast from 'react-hot-toast';
+import { aiService } from '../../services/mockServices';
+// import './AIChat.css';
+
+export function AIChat() {
   const [history, setHistory] = useState([
     { id: 1, title: 'Understanding WebSockets', time: 'Today' },
     { id: 2, title: 'React state patterns', time: 'Yesterday' },

@@ -1,4 +1,11 @@
-function ProfileSettings() {
+import { useState } from 'react';
+import toast from 'react-hot-toast';
+// import './ProfileSettings.css';
+import { Check } from 'lucide-react';
+import { useApp } from '../../context/AppContext';
+import { PageHeader } from '../../components/UI';
+
+export function ProfileSettings() {
   const { user, setUser } = useApp();
   const [name, setName] = useState(user?.name || '');
   const [bio, setBio] = useState('');

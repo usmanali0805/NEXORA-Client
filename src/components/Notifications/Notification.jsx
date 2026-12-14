@@ -1,4 +1,10 @@
-function Notifications() {
+import { useApp } from '../../context/AppContext';
+import { Button , PageHeader} from '../UI';
+import { Bell, Check } from 'lucide-react';
+// import './Notifications.css';
+
+
+export function Notifications() {
   const { notifications, setNotifications } = useApp();
   return (
     <>

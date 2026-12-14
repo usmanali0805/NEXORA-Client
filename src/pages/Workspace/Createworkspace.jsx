@@ -1,4 +1,13 @@
-function CreateWorkspace() {
+import { useState } from 'react';
+// import './Createworkspace.css';
+import { ArrowRight } from 'lucide-react';
+import { useNavigate } from 'react-router-dom';
+import { Button, PageHeader } from '../../components/UI';
+import { useApp } from '../../context/AppContext';
+import toast from 'react-hot-toast';
+
+
+export function CreateWorkspace() {
   const { workspaces, setWorkspaces, setActiveWorkspace } = useApp();
   const [form, setForm] = useState({ name: '', description: '', visibility: 'Private' });
   const nav = useNavigate();

@@ -77,18 +77,7 @@ function SearchPage() {
   return <Conversations />;
 }
 export {
-  Landing,
-  AuthPage,
-  Dashboard,
-  Workspace,
-  AIChat,
   Conversations,
-  CreateWorkspace,
-  JoinWorkspace,
-  WorkspaceMembers,
-  Notifications,
-  ProfileSettings,
-  SettingsPage,
-  NotFound,
+ 
   SearchPage,
 };

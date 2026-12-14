@@ -1,4 +1,17 @@
-function AuthPage({ mode }) {
+import { useNavigate } from 'react-router-dom';
+import { useState } from 'react';
+import { ArrowRight, Check, Eye, EyeOff, Lock, Mail, UserIcon } from 'lucide-react';
+import { motion } from 'framer-motion';
+import toast from 'react-hot-toast';
+import { useApp } from '../../context/AppContext';
+import { authService } from '../../services/mockServices';
+import { Logo, Button, PageHeader } from '../../components/UI';
+import { fade } from '../../utils/animations';
+import './Auth.css';
+import { Link } from 'react-router-dom';
+
+
+export function AuthPage({ mode }) {
   const nav = useNavigate();
   const { setUser } = useApp();
   const [email, setEmail] = useState('');
