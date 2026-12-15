@@ -7,7 +7,7 @@ import { useApp } from '../../context/AppContext';
 import toast from 'react-hot-toast';
 
 
-export function CreateWorkspace() {
+export default function CreateWorkspace() {
   const { workspaces, setWorkspaces, setActiveWorkspace } = useApp();
   const [form, setForm] = useState({ name: '', description: '', visibility: 'Private' });
   const nav = useNavigate();

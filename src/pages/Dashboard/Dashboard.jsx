@@ -3,9 +3,7 @@ import { Link } from 'react-router-dom';
 import { ArrowUpRight, FileText, Sparkles, Users, Plus } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
 import { Button, Avatar, PageHeader } from '../../components/UI';
-// import { fade } from '../../utils/animations';
-// import './Dashboard.css';
-import { activity } from '../../utils/mockData';
+// import { activity } from '../../utils/mockData';
 
 
 export function Dashboard() {

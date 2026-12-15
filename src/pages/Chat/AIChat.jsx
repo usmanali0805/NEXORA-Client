@@ -5,7 +5,7 @@ import toast from 'react-hot-toast';
 import { aiService } from '../../services/mockServices';
 // import './AIChat.css';
 
-export function AIChat() {
+export default function AIChat() {
   const [history, setHistory] = useState([
     { id: 1, title: 'Understanding WebSockets', time: 'Today' },
     { id: 2, title: 'React state patterns', time: 'Yesterday' },

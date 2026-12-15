@@ -2,7 +2,7 @@ import { useEffect, useState } from 'react';
 import { useNavigate, useParams, useSearchParams } from 'react-router-dom';
 import { ArrowRight, AtSign, Check, MoreHorizontal, Paperclip, PanelRightClose, PanelRightOpen, Search, Send, Smile, Users, X } from 'lucide-react';
 import { useApp } from '../../context/AppContext';
-import { Avatar, Button, EmptyState, Message, PageHeader } from '../../components/UI';
+import { Avatar, Button, EmptyState, PageHeader } from '../../components/UI';
 import toast from 'react-hot-toast';
 // import './Workspace.css';
 import { aiService } from '../../services/mockServices';

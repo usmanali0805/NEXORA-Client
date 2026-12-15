@@ -5,7 +5,7 @@ import toast from 'react-hot-toast';
 // import './Workspacemembers.css';
 
 
-export function WorkspaceMembers() {
+export default function WorkspaceMembers() {
   const { people } = useApp();
   return (
     <>
